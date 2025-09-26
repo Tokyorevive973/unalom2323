@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-color: black;
+    background: linear-gradient(to right,red,blue);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+
+.fő{
+    position: relative;
+    background-color: black;
+    background: linear-gradient(to right,blue,red);
+    width: 1000px;
+     max-width: 100%;
+     min-width: 480px;
+     border-radius: 20px;
+     overflow: hidden;
+     color: #ccc;
+     align-items: center;
+     justify-content: center;
+     box-shadow:0 5px 15px rgb(8, 144, 255) ;
+}
+
+.fő-con{
+    position: relative;
+    top: 0;
+    height: 100%;
+    width: 50%;
+     transition: all 0.6s ease-in-out;
+}
+
+
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 40px;
+    height: 100%;
+    text-align: center;
+    background-color: purple;
+}
+
+input{
+    width: 100%;
+    padding:   10px 15px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: #ccc;
+    color: red;
+    font-size: 13px;
+}
+
+button{
+    padding: 10px 15px;
+    margin-top: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: blue;
+    background-color: pink;
+    border:none ;
+    text-transform: uppercase;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+
+.toglee {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #573c97;
+    color: #fff;
+    padding: 0 40px;
+    text-align: center;
+    transition: all 0.6s ease-in-out;
+}
+
+
+
